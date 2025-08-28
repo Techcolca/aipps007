@@ -219,7 +219,6 @@ const resources = {
       // Dashboard and Navigation
       dashboard_title: "Titre du tableau de bord",
       manage_assistant: "Gérer l'assistant",
-      task_automation: "Automatisation des tâches",
       
       // Language Selector
       language: {
@@ -867,11 +866,6 @@ const resources = {
       "pricing.error": "Erreur",
       "pricing.process_error": "Erreur lors du traitement",
       "pricing.free_plan_activated": "Plan gratuit activé",
-      "pricing.pricing_note": "Tous les prix sont en USD. Annulation possible à tout moment.",
-      "pricing.limited_launch_offer": "Offre de lancement limitée",
-      "pricing.spots_remaining": "{{remaining}} places restantes sur {{total}}",
-      "pricing.spots_left_of_total": "{{remaining}} places restantes sur {{total}}",
-      "pricing.take_advantage_unique_prices": "Profitez de ces prix uniques maintenant!",
       
       // Integration Analytics
       "analytics_for": "Analyses pour",
@@ -1156,7 +1150,6 @@ const resources = {
       // Dashboard and Navigation
       dashboard_title: "Título del panel",
       manage_assistant: "Gestionar asistente",
-      task_automation: "Automatización de tareas",
       
       // Language Selector
       language: {
@@ -1804,11 +1797,6 @@ const resources = {
       "pricing.error": "Error",
       "pricing.process_error": "Error al procesar",
       "pricing.free_plan_activated": "Plan gratuito activado",
-      "pricing.pricing_note": "Todos los precios están en USD. Cancelación posible en cualquier momento.",
-      "pricing.limited_launch_offer": "Oferta de lanzamiento limitada",
-      "pricing.spots_remaining": "{{remaining}} lugares restantes de {{total}}",
-      "pricing.spots_left_of_total": "{{remaining}} lugares restantes de {{total}}",
-      "pricing.take_advantage_unique_prices": "¡Aprovecha estos precios únicos ahora!",
       
       // Integration Analytics
       "analytics_for": "Análisis para",
@@ -2093,7 +2081,6 @@ const resources = {
       // Dashboard and Navigation
       dashboard_title: "Dashboard title",
       manage_assistant: "Manage assistant",
-      task_automation: "Task automation",
       
       // Language Selector
       language: {
@@ -2741,11 +2728,6 @@ const resources = {
       "pricing.error": "Error",
       "pricing.process_error": "Error processing",
       "pricing.free_plan_activated": "Free plan activated",
-      "pricing.pricing_note": "All prices are in USD. Cancellation possible at any time.",
-      "pricing.limited_launch_offer": "Limited launch offer",
-      "pricing.spots_remaining": "{{remaining}} spots remaining out of {{total}}",
-      "pricing.spots_left_of_total": "{{remaining}} spots left out of {{total}}",
-      "pricing.take_advantage_unique_prices": "Take advantage of these unique prices now!",
       
       // Integration Analytics
       "analytics_for": "Analytics for",
