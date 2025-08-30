@@ -31,4 +31,5 @@ if (!process.env.DATABASE_URL) {
   db = drizzle(client, { schema });
 }
 
-export { client, db };
+// Exportar client como pool para mantener compatibilidad con routes.ts
+export { client as pool, db };
