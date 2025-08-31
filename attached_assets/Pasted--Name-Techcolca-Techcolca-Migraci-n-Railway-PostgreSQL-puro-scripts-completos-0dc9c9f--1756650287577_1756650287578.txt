@@ -1,0 +1,188 @@
+
+Name		
+Techcolca
+Techcolca
+✅ Migración Railway: PostgreSQL puro + scripts completos
+0dc9c9f
+ · 
+yesterday
+.env.example
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+.gitignore
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+.npmrc
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+.railwayignore
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+.replit
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+ARCHIVOS-IMPORTANTES-VERIFICAR.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+DEPLOY-DIRECTO-RAILWAY.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+GUIA-DEPLOY-RAILWAY-CLOUDFLARE.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+GUIA-DEPLOY-RAILWAY.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+GUIA-QA-TESTING.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+INTEGRACION-CHAT-FORMULARIOS.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+INTEGRACION-EXTERNA-SOLUCIONADO.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+MANUAL-GITHUB-UPDATE.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+PLAN-C-DESCARGA-UPLOAD.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+PRESENTACION-QA-RESUMEN.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+PUSH-GITHUB-MANUAL.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+Procfile
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+RAILWAY-DEPLOY-INMEDIATO.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+RAILWAY-VARIABLES-EXACTAS.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+README-DEPLOY.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+README-RAILWAY.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+README.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+SOLUCION-ALTERNATIVA-GITHUB.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+SOLUCION-CLIENTE-CHAT-FORMULARIO.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+SOLUCION-DATABASE-URL-CORRECTA.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+SOLUCION-FINAL-DEPLOY.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+SOLUCION-GIT-PUSH.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+SOLUCION-RAILWAY-POSTGRES-PRIVADO.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+SOLUCION-REPO-VACIO.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+UPDATE-GITHUB-TOKEN.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+UPLOAD-GITHUB-INSTRUCCIONES.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+UPLOAD-PASOS-EXACTOS.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+VARIABLES-FALTANTES-RAILWAY.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+VARIABLES-OPCIONALES-RAILWAY.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+add-default-pricing-plans.js
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+add-more-form-templates.js
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+add-pricing-plans.ts
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+clear-i18n-cache.js
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+create-admin.js
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+create-test-users.cjs
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+drizzle.config.ts
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+generated-icon.png
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+migrate-all-data.js
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+package-lock.json
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+package.json
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+postcss.config.js
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+railway-migrate.js
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+railway-start.sh
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+railway.json
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+replit.md
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+replit.nix
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+scrape-techcolca.js
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+setup-complete-db.js
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+setup-railway-db.js
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+setup-welcome-messages.cjs
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+tailwind.config.ts
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+temp-lang-change.js
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+theme.json
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+tsconfig.json
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
+vite.config.ts
+✅ Migración Railway: PostgreSQL puro + scripts completos
+yesterday
